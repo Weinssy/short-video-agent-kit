@@ -8,6 +8,7 @@ This catalog documents all custom skills included in `Weinssy/short-video-agent-
 
 | Skill | Purpose | Install |
 |---|---|---|
+| `mobile-canvas-render` | Phone / AI-Web mode: create & render `1080×1920 @ 30 fps` MP4 directly from uploaded `.mp3`/`.wav` VO + transcript using zero-CDN HTML Canvas/SVG (or Pillow/CairoSVG fallback) + FFmpeg SFX without BGM. | Upload `skills/mobile-canvas-render/SKILL.md` to AI Web or `npx skills add Weinssy/short-video-agent-kit --skill mobile-canvas-render` |
 | `wein-story-script` | Write 60 fps vertical (`1080×1920`) educational short scripts & storyboards (3-layer hook, platform safe zones, fact-check template). Supports Indonesian & English. | `npx skills add Weinssy/short-video-agent-kit --skill wein-story-script` |
 | `wein-story-render` | Build & render 60 fps stickman + papercut educational shorts in Remotion, synced to VO pauses via FFmpeg `silencedetect` and normalized to `-14 LUFS`. | `npx skills add Weinssy/short-video-agent-kit --skill wein-story-render` |
 | `repo-showcase-video` | Turn a GitHub repository + VO into a 10-beat vertical papercut product showcase with real browser screenshot proof and word-tag captions. | `npx skills add Weinssy/short-video-agent-kit --skill repo-showcase-video` |
